@@ -1,0 +1,69 @@
+<div class="container">
+
+  <div class="display-4 text-center">Cadastro de Livros</div>
+
+  <form [formGroup]="formGroupProduct">
+    <div class="mb-3">
+      <label for="inputId" class="form-label">Id</label>
+      <input formControlName="id"  type="text" class="form-control" id="inputId">
+    </div>
+
+   <div class="mb-3">
+      <label for="inputTitulo" class="form-label">Titulo</label>
+      <input formControlName="titulo"  type="text" class="form-control" id="inputTitulo">
+    </div>
+    
+    <div class="mb-3">
+      <label for="inputAutor" class="form-label">Autor</label>
+      <input formControlName="autor" type="text" class="form-control" id="inputAutor">
+    </div>
+
+    <div class="mb-3">
+      <label for="inputDescricao" class="form-label">Descrição</label>
+      <input formControlName="descricao"   type="text" class="form-control" id="inputDescricao">
+    </div>
+
+      <div class="mb-3">
+      <label for="inputEditora" class="form-label">Editora</label>
+      <input formControlName="editora"   type="text" class="form-control" id="inputEditora">
+    </div>
+
+    <div class="mb-3">
+      <label for="inputPreco" class="form-label">Preço</label>
+      <input formControlName="preco"   type="text" class="form-control" id="inputPreco">
+    </div>
+  
+   <button type="submit" class="btn btn-primary" (click)="save()">Salvar</button>
+
+  </form>
+
+  Total de produtos: {{products.length}}
+
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">ID</th>
+      <th scope="col">Titulo</th>
+      <th scope="col">Autor</th>
+      <th scope="col">Descrição</th>
+      <th scope="col">Editora</th>
+      <th scope="col">Preço</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let p of products">
+      <th scope="row">{{p.id}}</th>
+      <td>{{p.titulo}}</td>
+      <td>{{p.autor}}</td>
+      <td>{{p.descricao}}</td>
+      <td>{{p.editora}}</td>
+      <td>{{p.preco}}</td>
+    </tr>
+   
+    
+  </tbody>
+</table>
+
+
+
+</div>

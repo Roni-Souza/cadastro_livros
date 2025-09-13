@@ -1,0 +1,20 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "titulo": "Senhor dos aneis",
+      "autor": "Autor Desconhecido",
+      "descricao": "RPG",
+      "editora": "Editora Desconhecida",
+      "preco": 99.99
+    },
+    {
+      "id": 2,
+      "titulo": "Senhor dos aneis 2",
+      "autor": "Autor Desconhecido 2",
+      "descricao": "RPG 2",
+      "editora": "Editora Desconhecida 2",
+      "preco": 109.99
+    }
+  ]
+}
